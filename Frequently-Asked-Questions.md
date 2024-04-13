@@ -4,7 +4,7 @@
 Located at `~/.config/LDDC`.
 
 ### Some Lines in Netease Cloud Music's verbatim lyrics Are Not Translated
-Example: 中川翔子 - 65535 id: 2084102053 
+Example: 中川翔子 - 65535 id: 2084102053  
 This is caused by inconsistencies in the division of sentences between Netease Cloud Music's line-by-line lyrics and word-by-word lyrics.  
 If you open the Netease Cloud Music mobile app, you'll notice that some lines are also untranslated.
 
