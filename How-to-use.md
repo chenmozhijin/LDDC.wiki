@@ -1,4 +1,4 @@
-# Usage Guide
+# How to use
 
 ## 1. Searching
 
