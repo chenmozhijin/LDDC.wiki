@@ -27,6 +27,14 @@
 ### Glossary
 Mirror folder saved to the song folder - Save path = Selected mirror folder + Relative path from the song file directory to the traversed folder.
 
+### File formats that LDDC will scan
+
+3g2、 aac、 aif、 ape、 apev2、 dff、
+dsf、 flac、 m4a、 m4b、 mid、 mp3、
+mp4、 mpc、 ofr、 ofs、 ogg、 oggflac、
+oggtheora、 opus、 spx、 tak、 tta、
+wav、 wma、 wv
+
 ## 3. Open Encrypted Lyrics
 
 1. Click the "Open Encrypted Lyrics" button and select an encrypted lyric file (supports krc, qrc only).
