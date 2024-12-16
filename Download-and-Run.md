@@ -81,5 +81,5 @@ pip install -r requirements.txt
 Execute:
 
 ```sh
-python LDDC.py
+python -m LDDC
 ```
